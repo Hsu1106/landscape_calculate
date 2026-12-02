@@ -1,0 +1,14 @@
+# 原始資料（含個資：姓名、身分證、地址、抵押設定）不上 GitHub
+土地/
+data/
+output/
+
+# 謄本、照片、試算表等資料檔
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.pdf
+*.xls
+*.xlsx
+*.csv
