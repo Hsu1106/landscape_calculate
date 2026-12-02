@@ -1,14 +1,42 @@
-# 原始資料（含個資：姓名、身分證、地址、抵押設定）不上 GitHub
-土地/
-data/
-output/
+# 白名單：預設全部不進 git，只放行程式碼和說明文件。
+# 真實資料（謄本、照片、填好的 Excel、產出的總表）不管叫什麼名字、放哪個資料夾，都不會被 commit。
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/requirements-dev.txt
+!/pytest.ini
+!/landscape_calc/
+!/tests/
 
-# 謄本、照片、試算表等資料檔
+# 就算放在程式資料夾裡，資料檔也不收
 *.jpg
 *.jpeg
 *.png
 *.heic
+*.webp
+*.tif
+*.tiff
 *.pdf
 *.xls
 *.xlsx
+*.xlsm
+*.xlsb
+*.ods
+*.numbers
 *.csv
+*.tsv
+*.json
+*.txt
+!/requirements.txt
+!/requirements-dev.txt
+*.doc
+*.docx
+*.zip
+*.log
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
