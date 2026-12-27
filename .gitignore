@@ -6,6 +6,7 @@
 !/requirements.txt
 !/requirements-dev.txt
 !/pytest.ini
+!/sync.bat
 !/landscape_calc/
 !/tests/
 
